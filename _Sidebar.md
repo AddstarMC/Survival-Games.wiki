@@ -1,3 +1,3 @@
 * [Home](Home.md)
 * Arenas
-* Kits
+* [Kits](Kits.md)
